@@ -1,4 +1,6 @@
-V3.6.1: Improve the installer for newer CUDAs
+V3.6.1: 
+ Users: Improve the installer for newer CUDAs.
+ Developers: Adjust Dynamo-Scipion coordinate conversion to use `DYNAMO_POSITION_OFFSET` for 1-based indexing.
 V3.6.0:
  Users:
   - Binary updated to dynamo 1.1.591.
